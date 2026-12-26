@@ -1,9 +1,9 @@
 {
-  "name": "hypnotic-assembly-claude-plugin",
+  "name": "vendor-risk-compliance-plugin",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Hypnotic Assembly Enterprise Signals, LicenseDrift & ICM Architect Claude Plugin",
+  "description": "VendorRisk & Compliance Toolkit — Claude Plugin for B2B vendor security due diligence, domain DMARC/AI-readiness checks, and OSS license-drift guardrails.",
   "scripts": {
     "test": "node --test test/*.test.mjs"
   }

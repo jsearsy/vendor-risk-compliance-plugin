@@ -1,33 +1,32 @@
 {
-  "name": "hypnotic-assembly-enterprise-signals",
-  "displayName": "Hypnotic Assembly — Enterprise Signals, LicenseDrift & ICM Architect",
+  "name": "vendor-risk-compliance",
+  "displayName": "VendorRisk & Compliance Toolkit",
   "version": "1.0.0",
-  "description": "Enterprise B2B compliance & GTM intelligence MCP connectors (SaaS Trust Center SOC 2/AI Subprocessors, Email DNS/DMARC Technographics, AI Search GEO/llms.txt) plus zero-egress OSS LicenseDrift guard and ICM Context Bloat Architect skills.",
+  "description": "Automated B2B vendor security due diligence & repo compliance inside Claude: live SaaS Trust Center SOC 2/ISO 42001/AI subprocessor checks, domain DMARC/email security, AI readiness audits, and OSS license-drift guardrails.",
   "author": {
     "name": "Hypnotic Assembly LLC",
     "url": "https://github.com/jsearsy"
   },
-  "homepage": "https://github.com/jsearsy/hypnotic-assembly-claude-plugin#readme",
-  "repository": "https://github.com/jsearsy/hypnotic-assembly-claude-plugin",
+  "homepage": "https://github.com/jsearsy/vendor-risk-compliance-plugin#readme",
+  "repository": "https://github.com/jsearsy/vendor-risk-compliance-plugin",
   "license": "MIT",
   "keywords": [
-    "mcp",
+    "vendor-risk",
+    "compliance",
     "soc2",
     "iso42001",
     "trust-center",
+    "ai-subprocessors",
     "dmarc",
-    "email-deliverability",
+    "email-security",
     "llms-txt",
-    "geo",
     "license-compliance",
-    "icm",
-    "context-optimization",
-    "apify",
-    "enterprise"
+    "mcp",
+    "security"
   ],
   "userConfig": {
     "apify_token": {
-      "description": "Your Apify API token (https://console.apify.com/settings/integrations) to authenticate live Pay-Per-Event MCP tool calls ($0.0015-$0.005 per verified result; $0 on unreachable/not-found domains).",
+      "description": "Your Apify API token (https://console.apify.com/settings/integrations) to authenticate live Pay-Per-Event MCP vendor & domain checks ($0.0015-$0.005 per verified result; $0 on unreachable/not-found domains).",
       "sensitive": true
     }
   }

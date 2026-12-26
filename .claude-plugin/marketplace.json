@@ -1,32 +1,32 @@
 {
-  "name": "hypnotic-assembly",
+  "name": "vendor-risk-compliance",
   "owner": {
     "name": "Hypnotic Assembly LLC",
     "url": "https://github.com/jsearsy"
   },
   "plugins": [
     {
-      "name": "hypnotic-assembly-enterprise-signals",
+      "name": "vendor-risk-compliance",
       "source": "./",
-      "displayName": "Hypnotic Assembly — Enterprise Signals, LicenseDrift & ICM Architect",
+      "displayName": "VendorRisk & Compliance Toolkit",
       "version": "1.0.0",
-      "description": "Live Pay-Per-Event MCP connectors for SaaS Trust Center SOC 2 & AI Subprocessor monitoring, Email DNS/DMARC/SPF technographics, and AI GEO/llms.txt audits — paired with OSS MITNC-1.0 LicenseDrift and ICM Context Architect skills.",
+      "description": "Instant B2B vendor security due diligence & repo compliance inside Claude: live SaaS Trust Center SOC 2/ISO 42001/AI subprocessor checks, DMARC/email security audits, AI crawler readiness, and OSS MITNC-1.0 license-drift guardrails.",
       "author": {
         "name": "Hypnotic Assembly LLC",
         "url": "https://github.com/jsearsy"
       },
-      "homepage": "https://github.com/jsearsy/hypnotic-assembly-claude-plugin#readme",
-      "repository": "https://github.com/jsearsy/hypnotic-assembly-claude-plugin",
+      "homepage": "https://github.com/jsearsy/vendor-risk-compliance-plugin#readme",
+      "repository": "https://github.com/jsearsy/vendor-risk-compliance-plugin",
       "license": "MIT",
       "keywords": [
-        "mcp",
+        "vendor-risk",
+        "compliance",
         "soc2",
+        "iso42001",
         "trust-center",
         "dmarc",
-        "llms-txt",
         "license-compliance",
-        "icm",
-        "enterprise"
+        "mcp"
       ]
     }
   ]

@@ -11,11 +11,12 @@ test('plugin.json and marketplace.json follow official 2026 Claude Plugin schema
   const market = JSON.parse(readFileSync(join(ROOT, '.claude-plugin/marketplace.json'), 'utf8'));
   const mcp = JSON.parse(readFileSync(join(ROOT, '.mcp.json'), 'utf8'));
 
+  assert.equal(plugin.name, 'vendor-risk-compliance');
   assert.match(plugin.name, /^[a-z0-9-]+$/);
   assert.ok(plugin.displayName && plugin.version && plugin.description);
   assert.ok(plugin.userConfig?.apify_token?.sensitive === true);
 
-  assert.equal(market.name, 'hypnotic-assembly');
+  assert.equal(market.name, 'vendor-risk-compliance');
   assert.equal(market.plugins.length, 1);
   assert.equal(market.plugins[0].name, plugin.name);
   assert.equal(market.plugins[0].source, './');
@@ -38,7 +39,11 @@ test('plugin.json and marketplace.json follow official 2026 Claude Plugin schema
 test('all bundled skills have valid YAML frontmatter and zero symlinks exist', () => {
   const skillsDir = join(ROOT, 'skills');
   const entries = readdirSync(skillsDir).sort();
-  assert.deepEqual(entries, ['b2b-signal-intel', 'icm-context-architect', 'oss-license-drift-guard']);
+  assert.deepEqual(entries, [
+    'icm-context-architect',
+    'oss-license-drift-guard',
+    'vendor-security-due-diligence',
+  ]);
 
   for (const slug of entries) {
     const skillPath = join(skillsDir, slug, 'SKILL.md');
