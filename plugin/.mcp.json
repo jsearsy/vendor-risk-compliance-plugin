@@ -2,21 +2,21 @@
   "mcpServers": {
     "saas-trust-center-monitor": {
       "type": "http",
-      "url": "https://hypnotic_assembly--saas-trust-center-monitor.apify.actor/mcp",
+      "url": "https://hypnotic-assembly--saas-trust-center-monitor.apify.actor/mcp",
       "headers": {
         "Authorization": "Bearer ${user_config.apify_token}"
       }
     },
     "email-dns-deliverability": {
       "type": "http",
-      "url": "https://hypnotic_assembly--email-dns-deliverability-mcp.apify.actor/mcp",
+      "url": "https://hypnotic-assembly--email-dns-deliverability-mcp.apify.actor/mcp",
       "headers": {
         "Authorization": "Bearer ${user_config.apify_token}"
       }
     },
     "ai-geo-llms-txt-auditor": {
       "type": "http",
-      "url": "https://hypnotic_assembly--ai-geo-llms-txt-auditor.apify.actor/mcp",
+      "url": "https://hypnotic-assembly--ai-geo-llms-txt-auditor.apify.actor/mcp",
       "headers": {
         "Authorization": "Bearer ${user_config.apify_token}"
       }

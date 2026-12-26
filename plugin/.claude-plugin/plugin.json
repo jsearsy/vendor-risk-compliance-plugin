@@ -9,6 +9,7 @@
   },
   "homepage": "https://github.com/jsearsy/vendor-risk-compliance-plugin#readme",
   "repository": "https://github.com/jsearsy/vendor-risk-compliance-plugin",
+  "privacyPolicyUrl": "https://github.com/jsearsy/vendor-risk-compliance-plugin/blob/main/PRIVACY.md",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
@@ -25,6 +26,8 @@
   ],
   "userConfig": {
     "apify_token": {
+      "type": "string",
+      "title": "Apify API Token",
       "description": "Your Apify API token (https://console.apify.com/settings/integrations) to authenticate live Pay-Per-Event remote MCP vendor and domain checks ($0.0015-$0.005 per verified result; $0 on unreachable or not-found domains).",
       "sensitive": true
     }

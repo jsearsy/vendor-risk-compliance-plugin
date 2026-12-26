@@ -26,6 +26,8 @@
   ],
   "userConfig": {
     "apify_token": {
+      "type": "string",
+      "title": "Apify API Token",
       "description": "Your Apify API token (https://console.apify.com/settings/integrations) to authenticate live Pay-Per-Event MCP vendor & domain checks ($0.0015-$0.005 per verified result; $0 on unreachable/not-found domains).",
       "sensitive": true
     }
