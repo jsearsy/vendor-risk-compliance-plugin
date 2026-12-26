@@ -40,7 +40,6 @@ test('all bundled skills have valid YAML frontmatter and zero symlinks exist', (
   const skillsDir = join(ROOT, 'skills');
   const entries = readdirSync(skillsDir).sort();
   assert.deepEqual(entries, [
-    'icm-context-architect',
     'oss-license-drift-guard',
     'vendor-security-due-diligence',
   ]);

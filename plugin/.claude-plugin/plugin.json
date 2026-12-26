@@ -1,7 +1,7 @@
 {
   "name": "vendor-risk-compliance",
   "displayName": "VendorRisk & Compliance Toolkit",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Automated B2B vendor security due diligence and repository compliance inside Claude: live SaaS Trust Center SOC 2, ISO 42001, and AI subprocessor checks, domain DMARC and email security audits, AI crawler readiness, turnkey vetting commands, a read-only GRC reviewer agent, and local OSS license-drift guardrails.",
   "author": {
     "name": "Hypnotic Assembly LLC",
@@ -31,7 +31,7 @@
     "apify_token": {
       "type": "string",
       "title": "Apify API Token",
-      "description": "Your Apify API token (https://console.apify.com/settings/integrations) to authenticate live Pay-Per-Event remote MCP vendor and domain checks ($0.0015-$0.005 per verified result; $0 on unreachable or not-found domains).",
+      "description": "Your Apify API token (https://console.apify.com/settings/integrations) to authenticate live Pay-Per-Event remote vendor and domain checks (USD 0.0015 to USD 0.005 per verified result; USD 0 on unreachable or not-found domains).",
       "sensitive": true
     }
   }
