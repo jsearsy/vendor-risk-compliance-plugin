@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jsearsy/vendor-risk-compliance",
+  "description": "Live remote Streamable HTTP MCP servers for enterprise SaaS vendor security due diligence: Trust Center & SOC 2/ISO 42001 extraction, SPF/DKIM/DMARC DNS audit, and AI GEO / llms.txt transparency checks.",
+  "repository": {
+    "url": "https://github.com/jsearsy/vendor-risk-compliance-plugin",
+    "source": "github"
+  },
+  "version": "1.0.3",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hypnotic-assembly--saas-trust-center-monitor.apify.actor/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://hypnotic-assembly--email-dns-deliverability-mcp.apify.actor/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://hypnotic-assembly--ai-geo-llms-txt-auditor.apify.actor/mcp"
+    }
+  ]
+}
