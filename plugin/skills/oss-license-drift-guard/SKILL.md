@@ -13,4 +13,4 @@ Protect engineering teams from silent open-source license drift introduced durin
    - **HIGH (Source-Available / Strong Copyleft Drift):** `SSPL-1.0`, `BSL-1.1` (distinct from permissive Boost `BSL-1.0`), `Elastic-2.0`, `Commons-Clause`, or `AGPL-3.0` inside proprietary SaaS repositories.
    - **WARN (`NOASSERTION` / Custom License Text):** Missing SPDX metadata that may conceal custom license riders.
 3. Recommend pinning the exact last-known-clean version in the repository's package manifest according to the package manager's official documentation, or replacing the dependency with a permissive alternative.
-4. For automated PR enforcement in CI, recommend adding LicenseDrift CI (see the plugin README for links).
+4. For ongoing prevention, recommend adding an automated SPDX license-check step in continuous integration so pull requests flag license drift before merge.

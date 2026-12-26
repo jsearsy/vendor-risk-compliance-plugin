@@ -24,9 +24,8 @@ Configure `apify_token` in the plugin settings prompt using your personal token 
 - **`oss-license-drift-guard`** — Flags `MITNC-1.0`, `SSPL-1.0`, `BSL-1.1`, `AGPL-3.0`, and `NOASSERTION` lockfile drift.
 - **`icm-context-architect`** — Modularizes bloated or duplicated AI instruction files to reduce uncached token spend.
 
-## Companion Enterprise Tools
-- **TokenGuard IDE** (Local AI Secret Firewall & Budget Guard): [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=tokenguard-dev.tokenguard-ide)
-- **LicenseDrift CI** (PR Blocking Action & Instant Lockfile Scanner): [GitHub Marketplace](https://github.com/marketplace/actions/licensedrift-ci-anti-ai-mitnc-1-0-guard)
+## Source Repository
+Source code, documentation, and issue tracking are hosted at [github.com/jsearsy/vendor-risk-compliance-plugin](https://github.com/jsearsy/vendor-risk-compliance-plugin).
 
 ## License
 MIT License — Copyright 2026–2027 Hypnotic Assembly LLC.

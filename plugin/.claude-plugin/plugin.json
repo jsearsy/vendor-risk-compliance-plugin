@@ -1,7 +1,7 @@
 {
   "name": "vendor-risk-compliance",
   "displayName": "VendorRisk & Compliance Toolkit",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Automated B2B vendor security due diligence and repository compliance inside Claude: live SaaS Trust Center SOC 2, ISO 42001, and AI subprocessor checks, domain DMARC and email security audits, AI crawler readiness, turnkey vetting commands, a read-only GRC reviewer agent, and local OSS license-drift guardrails.",
   "author": {
     "name": "Hypnotic Assembly LLC",
