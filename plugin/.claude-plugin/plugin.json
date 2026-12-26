@@ -1,0 +1,32 @@
+{
+  "name": "vendor-risk-compliance",
+  "displayName": "VendorRisk & Compliance Toolkit",
+  "version": "1.0.0",
+  "description": "Automated B2B vendor security due diligence and repository compliance inside Claude: live SaaS Trust Center SOC 2, ISO 42001, and AI subprocessor checks, domain DMARC and email security audits, AI crawler readiness, and local OSS license-drift guardrails.",
+  "author": {
+    "name": "Hypnotic Assembly LLC",
+    "url": "https://github.com/jsearsy"
+  },
+  "homepage": "https://github.com/jsearsy/vendor-risk-compliance-plugin#readme",
+  "repository": "https://github.com/jsearsy/vendor-risk-compliance-plugin",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "vendor-risk",
+    "compliance",
+    "soc2",
+    "iso42001",
+    "trust-center",
+    "ai-subprocessors",
+    "dmarc",
+    "email-security",
+    "license-compliance",
+    "mcp"
+  ],
+  "userConfig": {
+    "apify_token": {
+      "description": "Your Apify API token (https://console.apify.com/settings/integrations) to authenticate live Pay-Per-Event remote MCP vendor and domain checks ($0.0015-$0.005 per verified result; $0 on unreachable or not-found domains).",
+      "sensitive": true
+    }
+  }
+}
