@@ -1,0 +1,10 @@
+{
+  "name": "hypnotic-assembly-claude-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hypnotic Assembly Enterprise Signals, LicenseDrift & ICM Architect Claude Plugin",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
